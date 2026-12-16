@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Launane, repostería de autor. Tartas, macarons y dulces artesanales hechos a mano y personalizados.">
+    <title>Launane · Repostería de autor</title>
+
+    <!-- Tipografías de Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="icon" type="image/png" href="img/favicon.png">
+    <script src="js/main.js" defer></script>
+</head>
+<body>
+
+    <!-- ===== BARRA DE AVISO ===== -->
+    <div class="aviso">
+        Pedidos personalizados con <strong>72 h</strong> de antelación · Recogida en obrador y envío local
+    </div>
+
+    <!-- ===== CABECERA ===== -->
+    <header class="cabecera">
+        <div class="contenedor">
+            <a href="index.html" class="logo">Launane<span>Repostería de autor</span></a>
+
+            <button type="button" class="menu-icono" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menú">☰</button>
+
+            <nav class="menu" id="menu-principal" aria-label="Principal">
+                <ul>
+                    <li><a href="index.html" class="activo">Inicio</a></li>
+                    <li><a href="pedidos.html">Pedidos</a></li>
+                    <li><a href="resenas.html">Reseñas</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                    <li><a href="pedidos.html" class="boton boton-principal">Encargar</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- ===== HERO ===== -->
+        <section class="hero">
+            <div class="contenedor">
+                <div>
+                    <span class="etiqueta">Obrador artesanal · Desde 2019</span>
+                    <h1>Dulces que se <em>recuerdan</em></h1>
+                    <p>
+                        En Launane creamos tartas y piezas de repostería únicas, hechas a mano
+                        con ingredientes de temporada y diseñadas para cada celebración.
+                    </p>
+                    <div class="hero-botones">
+                        <a href="pedidos.html" class="boton boton-principal">Diseña tu tarta</a>
+                        <a href="#coleccion" class="boton boton-borde">Ver colección</a>
+                    </div>
+
+                    <div class="hero-datos">
+                        <div><strong>+2.500</strong><span>Tartas creadas</span></div>
+                        <div><strong>4,9</strong><span>Valoración media</span></div>
+                        <div><strong>100%</strong><span>Hecho a mano</span></div>
+                    </div>
+                </div>
+
+                <div class="hero-imagen">
+                    <img class="foto" src="img/tarta-chocolate.webp" alt="Tarta de chocolate de Launane con rosetas de crema" width="853" height="1280" fetchpriority="high">
+                    <img class="sello" src="img/logo.webp" alt="Sello Launane" width="400" height="400">
+                    <span class="destello destello-1">✦</span>
+                    <span class="destello destello-2">✦</span>
+                    <span class="destello destello-3">✦</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== CINTA ANIMADA ===== -->
+        <div class="cinta" aria-hidden="true">
+            <div class="cinta-pista">
+                <span>Tartas de autor</span><span>✦</span>
+                <span>Mini tartas</span><span>✦</span>
+                <span>Mesas dulces</span><span>✦</span>
+                <span>Cheesecake</span><span>✦</span>
+                <span>Hecho a mano</span><span>✦</span>
+                <span>Tartas de autor</span><span>✦</span>
+                <span>Mini tartas</span><span>✦</span>
+                <span>Mesas dulces</span><span>✦</span>
+                <span>Cheesecake</span><span>✦</span>
+                <span>Hecho a mano</span><span>✦</span>
+            </div>
+        </div>
+
+        <!-- ===== COLECCIÓN ===== -->
+        <section class="seccion" id="coleccion">
+            <div class="contenedor">
+                <div class="titulo-seccion">
+                    <span class="etiqueta">La colección</span>
+                    <h2>Nuestras <em>creaciones</em></h2>
+                    <p>Cada pieza nace en nuestro obrador. Elige una de nuestras firmas o personalízala a tu gusto.</p>
+                </div>
+
+                <div class="productos">
+                    <article class="producto">
+                        <div class="producto-media">
+                            <img class="foto" src="img/tarta-rose.webp" alt="Tarta Rosé con rosetas rosas, lazos y corona dorada" loading="lazy" width="1280" height="853">
+                            <span class="insignia">Más pedida</span>
+                        </div>
+                        <div class="producto-info">
+                            <h3>Tarta Rosé</h3>
+                            <p>Bizcocho de vainilla y crema de frambuesa, con rosetas, lazos y corona de princesa.</p>
+                            <span class="precio">desde 45 € <small>/ 8 raciones</small></span>
+                        </div>
+                    </article>
+
+                    <article class="producto">
+                        <div class="producto-media">
+                            <img class="foto" src="img/tarta-oreo.webp" alt="Tarta de galleta Oreo con crema y galletas enteras" loading="lazy" width="853" height="1280">
+                        </div>
+                        <div class="producto-info">
+                            <h3>Tarta Oreo</h3>
+                            <p>Bizcocho de cacao, crema de vainilla con galleta y base crujiente de Oreo.</p>
+                            <span class="precio">desde 40 € <small>/ 8 raciones</small></span>
+                        </div>
+                    </article>
+
+                    <article class="producto">
+                        <div class="producto-media">
+                            <img class="foto" src="img/tarta-zanahoria.webp" alt="Naked cake de zanahoria con frosting de queso y nueces" loading="lazy" width="853" height="1280">
+                            <span class="insignia">Nuevo</span>
+                        </div>
+                        <div class="producto-info">
+                            <h3>Carrot cake</h3>
+                            <p>Tres capas de bizcocho de zanahoria, frosting de queso crema y nueces caramelizadas.</p>
+                            <span class="precio">desde 38 € <small>/ 8 raciones</small></span>
+                        </div>
+                    </article>
+
+                    <article class="producto">
+                        <div class="producto-media">
+                            <img class="foto" src="img/mini-tartas.webp" alt="Mini tartas de Oreo y porciones de cheesecake" loading="lazy" width="853" height="1280">
+                        </div>
+                        <div class="producto-info">
+                            <h3>Mini tartas</h3>
+                            <p>Mini tartas de autor y porciones de cheesecake para eventos y mesas dulces.</p>
+                            <span class="precio">a consultar</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== FILOSOFÍA ===== -->
+        <section class="seccion filosofia">
+            <div class="contenedor">
+                <div class="filosofia-media">
+                    <img class="foto" src="img/obrador.webp" alt="Manos amasando masa en el obrador de Launane" loading="lazy" width="755" height="500">
+                </div>
+
+                <div>
+                    <span class="etiqueta">Nuestra filosofía</span>
+                    <h2>Repostería con nombre propio</h2>
+                    <p>
+                        Launane nació de una idea sencilla: que cada tarta cuente la historia de quien la encarga.
+                        Por eso no trabajamos con catálogos cerrados, sino con piezas que diseñamos contigo.
+                    </p>
+                    <p>
+                        Usamos mantequilla de verdad, fruta de temporada y chocolate de origen. Sin conservantes y sin prisas.
+                    </p>
+
+                    <div class="valores">
+                        <div>
+                            <h4>Artesanal</h4>
+                            <p>Todo hecho a mano, pieza a pieza.</p>
+                        </div>
+                        <div>
+                            <h4>De temporada</h4>
+                            <p>Ingredientes frescos y de cercanía.</p>
+                        </div>
+                        <div>
+                            <h4>Único</h4>
+                            <p>Diseños que no se repiten.</p>
+                        </div>
+                    </div>
+
+                    <p class="firma">— Equipo Launane</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== GALERÍA ===== -->
+        <section class="seccion" id="galeria">
+            <div class="contenedor">
+                <div class="titulo-seccion">
+                    <span class="etiqueta">Galería</span>
+                    <h2>Recién salido del <em>obrador</em></h2>
+                    <p>Algunas de nuestras últimas creaciones. Pulsa sobre una foto para verla en grande.</p>
+                </div>
+
+                <div class="galeria">
+                    <button class="galeria-item galeria-alta" type="button" data-titulo="Mesa dulce de chocolate">
+                        <img src="img/mesa-dulce.webp" alt="Bandeja de mini tartas, brownies y cookies" loading="lazy" width="853" height="1280">
+                        <span>Mesa dulce de chocolate</span>
+                    </button>
+                    <button class="galeria-item galeria-ancha" type="button" data-titulo="Tarta Rosé">
+                        <img src="img/tarta-rose.webp" alt="Tarta Rosé con corona dorada" loading="lazy" width="1280" height="853">
+                        <span>Tarta Rosé</span>
+                    </button>
+                    <button class="galeria-item" type="button" data-titulo="Tarta Oreo">
+                        <img src="img/tarta-oreo.webp" alt="Tarta Oreo" loading="lazy" width="853" height="1280">
+                        <span>Tarta Oreo</span>
+                    </button>
+                    <button class="galeria-item" type="button" data-titulo="Tarta de chocolate">
+                        <img src="img/tarta-chocolate.webp" alt="Tarta de chocolate" loading="lazy" width="853" height="1280">
+                        <span>Tarta de chocolate</span>
+                    </button>
+                    <button class="galeria-item galeria-ancha" type="button" data-titulo="Mini tartas y cheesecake">
+                        <img src="img/mini-tartas.webp" alt="Mini tartas de Oreo y cheesecake" loading="lazy" width="853" height="1280">
+                        <span>Mini tartas y cheesecake</span>
+                    </button>
+                    <button class="galeria-item" type="button" data-titulo="Carrot cake">
+                        <img src="img/tarta-zanahoria.webp" alt="Carrot cake con nueces" loading="lazy" width="853" height="1280">
+                        <span>Carrot cake</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== RESEÑAS DESTACADAS ===== -->
+        <section class="seccion">
+            <div class="contenedor">
+                <div class="titulo-seccion">
+                    <span class="etiqueta">Lo que dicen de nosotros</span>
+                    <h2>Momentos <em>dulces</em></h2>
+                </div>
+
+                <!-- Reseñas de ejemplo: sustitúyelas por reseñas reales -->
+                <div class="resenas">
+                    <article class="resena">
+                        <div class="estrellas">★★★★★</div>
+                        <blockquote>La tarta de nuestra boda fue lo más comentado de la noche. Preciosa y deliciosa.</blockquote>
+                        <div class="autor">
+                            <div class="avatar">L</div>
+                            <div><strong>Lucía M.</strong><small>Tarta de boda</small></div>
+                        </div>
+                    </article>
+
+                    <article class="resena resena-destacada">
+                        <div class="estrellas">★★★★★</div>
+                        <blockquote>Les envié una idea muy vaga y me sorprendieron con algo mucho mejor de lo que imaginaba.</blockquote>
+                        <div class="autor">
+                            <div class="avatar">J</div>
+                            <div><strong>Javier R.</strong><small>Tarta personalizada</small></div>
+                        </div>
+                    </article>
+
+                    <article class="resena">
+                        <div class="estrellas">★★★★★</div>
+                        <blockquote>Los macarons de pistacho son adictivos. Ya es nuestro regalo de cumpleaños fijo.</blockquote>
+                        <div class="autor">
+                            <div class="avatar">A</div>
+                            <div><strong>Ana P.</strong><small>Caja de macarons</small></div>
+                        </div>
+                    </article>
+                </div>
+
+                <p class="centrado mt-3">
+                    <a href="resenas.html" class="boton boton-borde">Ver todas las reseñas</a>
+                </p>
+            </div>
+        </section>
+
+        <!-- ===== BANDA LLAMATIVA ===== -->
+        <section class="banda">
+            <div class="contenedor">
+                <span class="etiqueta etiqueta--rosa">Hecho para ti</span>
+                <h2>¿Tienes una celebración <em>en mente</em>?</h2>
+                <p>Cuéntanos tu idea y la convertimos en una pieza única. Elige forma, sabores, colores y mensaje.</p>
+                <a href="pedidos.html" class="boton boton-principal">Empezar mi pedido</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===== NEWSLETTER ===== -->
+    <section class="newsletter">
+        <div class="contenedor">
+            <div>
+                <h3>El Club Launane</h3>
+                <p>Novedades de temporada, ediciones limitadas y un 10 % en tu primer pedido.</p>
+            </div>
+            <form action="#">
+                <input type="email" placeholder="Tu correo electrónico" required aria-label="Correo electrónico">
+                <button type="submit" class="boton boton-principal">Unirme</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- ===== PIE DE PÁGINA ===== -->
+    <footer class="pie">
+        <div class="contenedor pie-columnas">
+            <div>
+                <a href="index.html" class="logo">Launane<span>Repostería de autor</span></a>
+                <p>Tartas y dulces artesanales diseñados a medida para tus momentos más especiales.</p>
+                <div class="redes">
+                    <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
+                    <a href="https://www.tiktok.com/" target="_blank" rel="noopener">TikTok</a>
+                    <a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a>
+                    <a href="https://www.pinterest.com/" target="_blank" rel="noopener">Pinterest</a>
+                </div>
+            </div>
+
+            <div>
+                <h4>Explora</h4>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="index.html#coleccion">Colección</a></li>
+                    <li><a href="pedidos.html">Hacer un pedido</a></li>
+                    <li><a href="resenas.html">Reseñas</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4>Ayuda</h4>
+                <ul>
+                    <li><a href="#">Preguntas frecuentes</a></li>
+                    <li><a href="#">Envíos y recogida</a></li>
+                    <li><a href="#">Alérgenos</a></li>
+                    <li><a href="#">Cuidado de tu tarta</a></li>
+                    <li><a href="#">Tarjetas regalo</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4>Visítanos</h4>
+                <ul>
+                    <li>Calle de las Rosas, 12</li>
+                    <li>28004 Madrid</li>
+                    <li><a href="tel:+34910000000">+34 910 000 000</a></li>
+                    <li><a href="mailto:hola@launane.es">hola@launane.es</a></li>
+                    <li>Mar–Sáb · 10:00–20:00</li>
+                </ul>
+                <div class="sellos-pie">
+                    <span>Artesanal</span>
+                    <span>Sin conservantes</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="pie-final">
+            <div class="contenedor">
+                <p>© 2026 Launane · Repostería de autor · Proyecto ficticio con fines formativos.</p>
+                <nav>
+                    <a href="#">Aviso legal</a>
+                    <a href="#">Privacidad</a>
+                    <a href="#">Cookies</a>
+                </nav>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

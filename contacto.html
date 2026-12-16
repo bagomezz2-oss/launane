@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Launane, repostería de autor. Tartas, macarons y dulces artesanales hechos a mano y personalizados.">
+    <title>Contacto y ubicación · Launane</title>
+
+    <!-- Tipografías de Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="icon" type="image/png" href="img/favicon.png">
+    <script src="js/main.js" defer></script>
+</head>
+<body>
+
+    <!-- ===== BARRA DE AVISO ===== -->
+    <div class="aviso">
+        Pedidos personalizados con <strong>72 h</strong> de antelación · Recogida en obrador y envío local
+    </div>
+
+    <!-- ===== CABECERA ===== -->
+    <header class="cabecera">
+        <div class="contenedor">
+            <a href="index.html" class="logo">Launane<span>Repostería de autor</span></a>
+
+            <button type="button" class="menu-icono" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menú">☰</button>
+
+            <nav class="menu" id="menu-principal" aria-label="Principal">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="pedidos.html">Pedidos</a></li>
+                    <li><a href="resenas.html">Reseñas</a></li>
+                    <li><a href="contacto.html" class="activo">Contacto</a></li>
+                    <li><a href="pedidos.html" class="boton boton-principal">Encargar</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="cabecera-pagina">
+            <div class="contenedor">
+                <p class="migas"><a href="index.html">Inicio</a> / Contacto</p>
+                <h1>Hablemos de <em>dulces</em></h1>
+                <p>Visítanos en el obrador o escríbenos. Te responderemos en menos de 24 horas.</p>
+            </div>
+        </section>
+
+        <section class="seccion seccion--pegada">
+            <div class="contenedor">
+                <div class="contacto-layout">
+
+                    <div class="datos-contacto">
+                        <div class="dato">
+                            <div class="icono">📍</div>
+                            <div>
+                                <h3>Obrador y tienda</h3>
+                                <p>Calle de las Rosas, 12<br>28004 Madrid</p>
+                            </div>
+                        </div>
+
+                        <div class="dato">
+                            <div class="icono">✉️</div>
+                            <div>
+                                <h3>Escríbenos</h3>
+                                <p><a href="mailto:hola@launane.es">hola@launane.es</a><br>
+                                   <a href="tel:+34910000000">+34 910 000 000</a></p>
+                            </div>
+                        </div>
+
+                        <div class="dato">
+                            <div class="icono">🕰️</div>
+                            <div class="flex-1">
+                                <h3>Horario</h3>
+                                <table class="horario">
+                                    <tr><td>Lunes</td><td>Cerrado</td></tr>
+                                    <tr><td>Martes – Viernes</td><td>10:00 – 20:00</td></tr>
+                                    <tr><td>Sábado</td><td>10:00 – 15:00</td></tr>
+                                    <tr><td>Domingo</td><td>Solo recogidas</td></tr>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+
+                    <form class="formulario" action="#">
+                        <h2 class="titulo-formulario">Envíanos un mensaje</h2>
+                        <div class="campos">
+                            <div>
+                                <label for="c-nombre">Nombre</label>
+                                <input type="text" id="c-nombre" required>
+                            </div>
+                            <div>
+                                <label for="c-email">Email</label>
+                                <input type="email" id="c-email" required>
+                            </div>
+                            <div class="campo-completo">
+                                <label for="c-asunto">Asunto</label>
+                                <select id="c-asunto">
+                                    <option>Información general</option>
+                                    <option>Pedido en curso</option>
+                                    <option>Bodas y eventos</option>
+                                    <option>Colaboraciones</option>
+                                </select>
+                            </div>
+                            <div class="campo-completo">
+                                <label for="c-mensaje">Mensaje</label>
+                                <textarea id="c-mensaje" required></textarea>
+                            </div>
+                            <div class="campo-completo">
+                                <label class="casilla">
+                                    <input type="checkbox" required>
+                                    Acepto la política de privacidad.
+                                </label>
+                            </div>
+                        </div>
+                        <br>
+                        <button type="submit" class="boton boton-principal">Enviar mensaje</button>
+                    </form>
+                </div>
+
+                <!-- Mapa: cambia la dirección del enlace por la real -->
+                <div class="mapa">
+                    <iframe
+                        src="https://www.google.com/maps?q=Puerta+del+Sol+Madrid&output=embed"
+                        title="Ubicación de Launane"
+                        loading="lazy"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===== NEWSLETTER ===== -->
+    <section class="newsletter">
+        <div class="contenedor">
+            <div>
+                <h3>El Club Launane</h3>
+                <p>Novedades de temporada, ediciones limitadas y un 10 % en tu primer pedido.</p>
+            </div>
+            <form action="#">
+                <input type="email" placeholder="Tu correo electrónico" required aria-label="Correo electrónico">
+                <button type="submit" class="boton boton-principal">Unirme</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- ===== PIE DE PÁGINA ===== -->
+    <footer class="pie">
+        <div class="contenedor pie-columnas">
+            <div>
+                <a href="index.html" class="logo">Launane<span>Repostería de autor</span></a>
+                <p>Tartas y dulces artesanales diseñados a medida para tus momentos más especiales.</p>
+                <div class="redes">
+                    <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
+                    <a href="https://www.tiktok.com/" target="_blank" rel="noopener">TikTok</a>
+                    <a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a>
+                    <a href="https://www.pinterest.com/" target="_blank" rel="noopener">Pinterest</a>
+                </div>
+            </div>
+
+            <div>
+                <h4>Explora</h4>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="index.html#coleccion">Colección</a></li>
+                    <li><a href="pedidos.html">Hacer un pedido</a></li>
+                    <li><a href="resenas.html">Reseñas</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4>Ayuda</h4>
+                <ul>
+                    <li><a href="#">Preguntas frecuentes</a></li>
+                    <li><a href="#">Envíos y recogida</a></li>
+                    <li><a href="#">Alérgenos</a></li>
+                    <li><a href="#">Cuidado de tu tarta</a></li>
+                    <li><a href="#">Tarjetas regalo</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4>Visítanos</h4>
+                <ul>
+                    <li>Calle de las Rosas, 12</li>
+                    <li>28004 Madrid</li>
+                    <li><a href="tel:+34910000000">+34 910 000 000</a></li>
+                    <li><a href="mailto:hola@launane.es">hola@launane.es</a></li>
+                    <li>Mar–Sáb · 10:00–20:00</li>
+                </ul>
+                <div class="sellos-pie">
+                    <span>Artesanal</span>
+                    <span>Sin conservantes</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="pie-final">
+            <div class="contenedor">
+                <p>© 2026 Launane · Repostería de autor · Proyecto ficticio con fines formativos.</p>
+                <nav>
+                    <a href="#">Aviso legal</a>
+                    <a href="#">Privacidad</a>
+                    <a href="#">Cookies</a>
+                </nav>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

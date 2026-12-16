@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Launane, repostería de autor. Tartas, macarons y dulces artesanales hechos a mano y personalizados.">
+    <title>Pedidos personalizados · Launane</title>
+
+    <!-- Tipografías de Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="icon" type="image/png" href="img/favicon.png">
+    <script src="js/main.js" defer></script>
+</head>
+<body>
+
+    <!-- ===== BARRA DE AVISO ===== -->
+    <div class="aviso">
+        Pedidos personalizados con <strong>72 h</strong> de antelación · Recogida en obrador y envío local
+    </div>
+
+    <!-- ===== CABECERA ===== -->
+    <header class="cabecera">
+        <div class="contenedor">
+            <a href="index.html" class="logo">Launane<span>Repostería de autor</span></a>
+
+            <button type="button" class="menu-icono" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menú">☰</button>
+
+            <nav class="menu" id="menu-principal" aria-label="Principal">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="pedidos.html" class="activo">Pedidos</a></li>
+                    <li><a href="resenas.html">Reseñas</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                    <li><a href="pedidos.html" class="boton boton-principal">Encargar</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="cabecera-pagina">
+            <div class="contenedor">
+                <p class="migas"><a href="index.html">Inicio</a> / Pedidos</p>
+                <h1>Diseña tu <em>pieza única</em></h1>
+                <p>Elige el formato, los sabores y la decoración. Revisaremos tu pedido y te confirmaremos el presupuesto en menos de 24 horas.</p>
+            </div>
+        </section>
+
+        <section class="seccion seccion--pegada">
+            <div class="contenedor pedido-layout">
+
+                <!-- El formulario aún no envía datos (no hay backend). action="#" de momento. -->
+                <form class="formulario" action="#" method="post">
+
+                    <!-- PASO 1 -->
+                    <fieldset class="paso">
+                        <legend><span>1</span> ¿Qué te apetece?</legend>
+                        <div class="opciones">
+                            <div class="opcion">
+                                <input type="radio" name="producto" id="p-tarta" value="tarta" checked>
+                                <label for="p-tarta"><strong>Tarta</strong><small>De 8 a 30 raciones</small></label>
+                            </div>
+                            <div class="opcion">
+                                <input type="radio" name="producto" id="p-cupcakes" value="cupcakes">
+                                <label for="p-cupcakes"><strong>Cupcakes</strong><small>Cajas de 6, 12 o 24</small></label>
+                            </div>
+                            <div class="opcion">
+                                <input type="radio" name="producto" id="p-macarons" value="macarons">
+                                <label for="p-macarons"><strong>Macarons</strong><small>Cajas de 12 o 24</small></label>
+                            </div>
+                            <div class="opcion">
+                                <input type="radio" name="producto" id="p-mesa" value="mesa-dulce">
+                                <label for="p-mesa"><strong>Mesa dulce</strong><small>Para eventos</small></label>
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <!-- PASO 2 -->
+                    <fieldset class="paso">
+                        <legend><span>2</span> Tamaño y ocasión</legend>
+                        <div class="campos">
+                            <div>
+                                <label for="raciones">Raciones</label>
+                                <select id="raciones" name="raciones">
+                                    <option>8 raciones</option>
+                                    <option>12 raciones</option>
+                                    <option>20 raciones</option>
+                                    <option>30 raciones</option>
+                                    <option>Más de 30 (consultar)</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="ocasion">Ocasión</label>
+                                <select id="ocasion" name="ocasion">
+                                    <option>Cumpleaños</option>
+                                    <option>Boda</option>
+                                    <option>Bautizo / Comunión</option>
+                                    <option>Aniversario</option>
+                                    <option>Evento de empresa</option>
+                                    <option>Sin ocasión, ¡por placer!</option>
+                                </select>
+                            </div>
+                            <div class="campo-completo">
+                                <span class="texto-label">Forma</span>
+                                <div class="chips">
+                                    <div class="opcion"><input type="radio" name="forma" id="f-redonda" checked><label for="f-redonda">Redonda</label></div>
+                                    <div class="opcion"><input type="radio" name="forma" id="f-cuadrada"><label for="f-cuadrada">Cuadrada</label></div>
+                                    <div class="opcion"><input type="radio" name="forma" id="f-corazon"><label for="f-corazon">Corazón</label></div>
+                                    <div class="opcion"><input type="radio" name="forma" id="f-pisos"><label for="f-pisos">Por pisos</label></div>
+                                </div>
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <!-- PASO 3 -->
+                    <fieldset class="paso">
+                        <legend><span>3</span> Sabores</legend>
+                        <div class="campos">
+                            <div>
+                                <label for="bizcocho">Bizcocho</label>
+                                <select id="bizcocho" name="bizcocho">
+                                    <option>Vainilla de Madagascar</option>
+                                    <option>Chocolate intenso</option>
+                                    <option>Red velvet</option>
+                                    <option>Limón y amapola</option>
+                                    <option>Pistacho</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="cobertura">Cobertura</label>
+                                <select id="cobertura" name="cobertura">
+                                    <option>Buttercream suizo</option>
+                                    <option>Ganache de chocolate</option>
+                                    <option>Crema de queso</option>
+                                    <option>Fondant</option>
+                                </select>
+                            </div>
+                            <div class="campo-completo">
+                                <span class="texto-label">Relleno (puedes elegir varios)</span>
+                                <div class="chips">
+                                    <div class="opcion"><input type="checkbox" name="relleno" id="r-frambuesa" checked><label for="r-frambuesa">Frambuesa</label></div>
+                                    <div class="opcion"><input type="checkbox" name="relleno" id="r-fresa"><label for="r-fresa">Fresa y nata</label></div>
+                                    <div class="opcion"><input type="checkbox" name="relleno" id="r-dulce"><label for="r-dulce">Dulce de leche</label></div>
+                                    <div class="opcion"><input type="checkbox" name="relleno" id="r-lichi"><label for="r-lichi">Lichi y rosa</label></div>
+                                    <div class="opcion"><input type="checkbox" name="relleno" id="r-avellana"><label for="r-avellana">Praliné de avellana</label></div>
+                                    <div class="opcion"><input type="checkbox" name="relleno" id="r-limon"><label for="r-limon">Lemon curd</label></div>
+                                </div>
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <!-- PASO 4 -->
+                    <fieldset class="paso">
+                        <legend><span>4</span> Decoración</legend>
+                        <div class="campos">
+                            <div class="campo-completo">
+                                <span class="texto-label">Color principal</span>
+                                <div class="colores">
+                                    <div class="opcion"><input type="radio" name="color" id="c-rosa" checked><label for="c-rosa" style="background:#f2a7c0" title="Rosa"></label></div>
+                                    <div class="opcion"><input type="radio" name="color" id="c-fucsia"><label for="c-fucsia" style="background:#e04a82" title="Fucsia"></label></div>
+                                    <div class="opcion"><input type="radio" name="color" id="c-blanco"><label for="c-blanco" style="background:#fff8f6" title="Blanco roto"></label></div>
+                                    <div class="opcion"><input type="radio" name="color" id="c-lila"><label for="c-lila" style="background:#c9a7e0" title="Lila"></label></div>
+                                    <div class="opcion"><input type="radio" name="color" id="c-oro"><label for="c-oro" style="background:#c9a063" title="Dorado"></label></div>
+                                </div>
+                            </div>
+                            <div class="campo-completo">
+                                <span class="texto-label">Extras</span>
+                                <div class="chips">
+                                    <div class="opcion"><input type="checkbox" id="e-flores"><label for="e-flores">Flores naturales +8 €</label></div>
+                                    <div class="opcion"><input type="checkbox" id="e-oro"><label for="e-oro">Pan de oro +6 €</label></div>
+                                    <div class="opcion"><input type="checkbox" id="e-topper"><label for="e-topper">Topper personalizado +10 €</label></div>
+                                    <div class="opcion"><input type="checkbox" id="e-velas"><label for="e-velas">Velas de diseño +4 €</label></div>
+                                </div>
+                            </div>
+                            <div>
+                                <label for="mensaje-tarta">Mensaje en la tarta</label>
+                                <input type="text" id="mensaje-tarta" name="mensaje-tarta" maxlength="40" placeholder="Ej: ¡Feliz 30, Marta!">
+                                <p class="ayuda">Máximo 40 caracteres.</p>
+                            </div>
+                            <div>
+                                <label for="inspiracion">Foto de inspiración</label>
+                                <input type="file" id="inspiracion" name="inspiracion" accept="image/*">
+                            </div>
+                            <div class="campo-completo">
+                                <label for="ideas">Cuéntanos tu idea</label>
+                                <textarea id="ideas" name="ideas" placeholder="Temática, estilo, detalles que no pueden faltar..."></textarea>
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <!-- PASO 5 -->
+                    <fieldset class="paso">
+                        <legend><span>5</span> Entrega y datos</legend>
+                        <div class="campos">
+                            <div>
+                                <label for="fecha">Fecha</label>
+                                <input type="date" id="fecha" name="fecha" required>
+                                <p class="ayuda">Mínimo 72 h de antelación.</p>
+                            </div>
+                            <div>
+                                <label for="entrega">Entrega</label>
+                                <select id="entrega" name="entrega">
+                                    <option>Recogida en el obrador</option>
+                                    <option>Envío a domicilio (Madrid)</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="nombre">Nombre y apellidos</label>
+                                <input type="text" id="nombre" name="nombre" required>
+                            </div>
+                            <div>
+                                <label for="telefono">Teléfono</label>
+                                <input type="tel" id="telefono" name="telefono" required>
+                            </div>
+                            <div class="campo-completo">
+                                <label for="email">Correo electrónico</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            <div class="campo-completo">
+                                <label for="alergias">Alergias o intolerancias</label>
+                                <input type="text" id="alergias" name="alergias" placeholder="Ej: frutos secos, lactosa...">
+                            </div>
+                            <div class="campo-completo">
+                                <label class="casilla">
+                                    <input type="checkbox" required>
+                                    He leído y acepto la política de privacidad y las condiciones de pedido.
+                                </label>
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <button type="submit" class="boton boton-principal">Solicitar presupuesto</button>
+                </form>
+
+                <!-- Resumen lateral -->
+                <aside class="resumen">
+                    <h3>Cómo funciona</h3>
+                    <ul>
+                        <li>Diseñas tu pieza con este formulario.</li>
+                        <li>Te enviamos presupuesto y boceto en 24 h.</li>
+                        <li>Confirmas con una señal del 30 %.</li>
+                        <li>La elaboramos a mano para tu fecha.</li>
+                    </ul>
+                    <p class="nota">Las tartas por pisos y las mesas dulces requieren al menos 2 semanas de antelación.</p>
+                    <div class="adorno">✦</div>
+                    <p class="nota">¿Dudas? Escríbenos a <a href="mailto:hola@launane.es">hola@launane.es</a></p>
+                </aside>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===== NEWSLETTER ===== -->
+    <section class="newsletter">
+        <div class="contenedor">
+            <div>
+                <h3>El Club Launane</h3>
+                <p>Novedades de temporada, ediciones limitadas y un 10 % en tu primer pedido.</p>
+            </div>
+            <form action="#">
+                <input type="email" placeholder="Tu correo electrónico" required aria-label="Correo electrónico">
+                <button type="submit" class="boton boton-principal">Unirme</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- ===== PIE DE PÁGINA ===== -->
+    <footer class="pie">
+        <div class="contenedor pie-columnas">
+            <div>
+                <a href="index.html" class="logo">Launane<span>Repostería de autor</span></a>
+                <p>Tartas y dulces artesanales diseñados a medida para tus momentos más especiales.</p>
+                <div class="redes">
+                    <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
+                    <a href="https://www.tiktok.com/" target="_blank" rel="noopener">TikTok</a>
+                    <a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a>
+                    <a href="https://www.pinterest.com/" target="_blank" rel="noopener">Pinterest</a>
+                </div>
+            </div>
+
+            <div>
+                <h4>Explora</h4>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="index.html#coleccion">Colección</a></li>
+                    <li><a href="pedidos.html">Hacer un pedido</a></li>
+                    <li><a href="resenas.html">Reseñas</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4>Ayuda</h4>
+                <ul>
+                    <li><a href="#">Preguntas frecuentes</a></li>
+                    <li><a href="#">Envíos y recogida</a></li>
+                    <li><a href="#">Alérgenos</a></li>
+                    <li><a href="#">Cuidado de tu tarta</a></li>
+                    <li><a href="#">Tarjetas regalo</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4>Visítanos</h4>
+                <ul>
+                    <li>Calle de las Rosas, 12</li>
+                    <li>28004 Madrid</li>
+                    <li><a href="tel:+34910000000">+34 910 000 000</a></li>
+                    <li><a href="mailto:hola@launane.es">hola@launane.es</a></li>
+                    <li>Mar–Sáb · 10:00–20:00</li>
+                </ul>
+                <div class="sellos-pie">
+                    <span>Artesanal</span>
+                    <span>Sin conservantes</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="pie-final">
+            <div class="contenedor">
+                <p>© 2026 Launane · Repostería de autor · Proyecto ficticio con fines formativos.</p>
+                <nav>
+                    <a href="#">Aviso legal</a>
+                    <a href="#">Privacidad</a>
+                    <a href="#">Cookies</a>
+                </nav>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

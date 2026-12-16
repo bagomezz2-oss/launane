@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Launane, repostería de autor. Tartas, macarons y dulces artesanales hechos a mano y personalizados.">
+    <title>Reseñas · Launane</title>
+
+    <!-- Tipografías de Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="icon" type="image/png" href="img/favicon.png">
+    <script src="js/main.js" defer></script>
+</head>
+<body>
+
+    <!-- ===== BARRA DE AVISO ===== -->
+    <div class="aviso">
+        Pedidos personalizados con <strong>72 h</strong> de antelación · Recogida en obrador y envío local
+    </div>
+
+    <!-- ===== CABECERA ===== -->
+    <header class="cabecera">
+        <div class="contenedor">
+            <a href="index.html" class="logo">Launane<span>Repostería de autor</span></a>
+
+            <button type="button" class="menu-icono" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menú">☰</button>
+
+            <nav class="menu" id="menu-principal" aria-label="Principal">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="pedidos.html">Pedidos</a></li>
+                    <li><a href="resenas.html" class="activo">Reseñas</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                    <li><a href="pedidos.html" class="boton boton-principal">Encargar</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="cabecera-pagina">
+            <div class="contenedor">
+                <p class="migas"><a href="index.html">Inicio</a> / Reseñas</p>
+                <h1>Lo que dicen <em>de nosotros</em></h1>
+                <p>Cada reseña es una celebración que hemos tenido el placer de endulzar.</p>
+            </div>
+        </section>
+
+        <section class="seccion seccion--pegada">
+            <div class="contenedor">
+
+                <!-- Resumen de puntuaciones -->
+                <div class="puntuacion-global">
+                    <div class="nota-media">
+                        <strong>4,9</strong>
+                        <div class="estrellas">★★★★★</div>
+                        <small>Basado en 320 reseñas</small>
+                    </div>
+                    <ul class="barras">
+                        <li>5 estrellas <div class="barra"><span style="width: 92%"></span></div> 92 %</li>
+                        <li>4 estrellas <div class="barra"><span style="width: 6%"></span></div> 6 %</li>
+                        <li>3 estrellas <div class="barra"><span style="width: 2%"></span></div> 2 %</li>
+                        <li>2 estrellas <div class="barra"><span style="width: 0%"></span></div> 0 %</li>
+                        <li>1 estrella <div class="barra"><span style="width: 0%"></span></div> 0 %</li>
+                    </ul>
+                </div>
+
+                <!-- Reseñas de ejemplo: sustitúyelas por reseñas reales -->
+                <div class="resenas">
+                    <article class="resena">
+                        <div class="estrellas">★★★★★</div>
+                        <blockquote>La tarta de nuestra boda fue lo más comentado de la noche. Preciosa y deliciosa.</blockquote>
+                        <div class="autor">
+                            <div class="avatar">L</div>
+                            <div><strong>Lucía M.</strong><small>Tarta de boda · Octubre 2026</small></div>
+                        </div>
+                    </article>
+
+                    <article class="resena resena-destacada">
+                        <div class="estrellas">★★★★★</div>
+                        <blockquote>Les envié una idea muy vaga y me sorprendieron con algo mucho mejor de lo que imaginaba.</blockquote>
+                        <div class="autor">
+                            <div class="avatar">J</div>
+                            <div><strong>Javier R.</strong><small>Tarta personalizada · Septiembre 2026</small></div>
+                        </div>
+                    </article>
+
+                    <article class="resena">
+                        <div class="estrellas">★★★★★</div>
+                        <blockquote>Los macarons de pistacho son adictivos. Ya es nuestro regalo de cumpleaños fijo.</blockquote>
+                        <div class="autor">
+                            <div class="avatar">A</div>
+                            <div><strong>Ana P.</strong><small>Caja de macarons · Agosto 2026</small></div>
+                        </div>
+                    </article>
+
+                    <article class="resena">
+                        <div class="estrellas">★★★★★</div>
+                        <blockquote>Pedimos una mesa dulce para la comunión y todo llegó perfecto y a tiempo. Un trato de diez.</blockquote>
+                        <div class="autor">
+                            <div class="avatar">M</div>
+                            <div><strong>Marta G.</strong><small>Mesa dulce · Mayo 2026</small></div>
+                        </div>
+                    </article>
+
+                    <article class="resena">
+                        <div class="estrellas">★★★★☆</div>
+                        <blockquote>El red velvet, espectacular. Solo echo de menos más opciones sin gluten.</blockquote>
+                        <div class="autor">
+                            <div class="avatar">D</div>
+                            <div><strong>David S.</strong><small>Tarta Rosé · Abril 2026</small></div>
+                        </div>
+                    </article>
+
+                    <article class="resena resena-destacada">
+                        <div class="estrellas">★★★★★</div>
+                        <blockquote>Encargamos los cupcakes para un evento de empresa y nuestros clientes aún preguntan por ellos.</blockquote>
+                        <div class="autor">
+                            <div class="avatar">C</div>
+                            <div><strong>Carla F.</strong><small>Cupcakes de autor · Marzo 2026</small></div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Formulario para dejar reseña -->
+        <section class="seccion filosofia">
+            <div class="contenedor contenedor--estrecho">
+                <div class="titulo-seccion">
+                    <span class="etiqueta">Tu opinión cuenta</span>
+                    <h2>Deja tu <em>reseña</em></h2>
+                </div>
+
+                <form class="formulario" action="#">
+                    <div class="campos">
+                        <div>
+                            <label for="r-nombre">Nombre</label>
+                            <input type="text" id="r-nombre" required>
+                        </div>
+                        <div>
+                            <label for="r-producto">Producto</label>
+                            <select id="r-producto">
+                                <option>Tarta</option>
+                                <option>Macarons</option>
+                                <option>Cupcakes</option>
+                                <option>Mesa dulce</option>
+                            </select>
+                        </div>
+                        <div class="campo-completo">
+                            <span class="texto-label">Puntuación</span>
+                            <div class="chips">
+                                <div class="opcion"><input type="radio" name="estrellas" id="s5" checked><label for="s5">★★★★★</label></div>
+                                <div class="opcion"><input type="radio" name="estrellas" id="s4"><label for="s4">★★★★</label></div>
+                                <div class="opcion"><input type="radio" name="estrellas" id="s3"><label for="s3">★★★</label></div>
+                                <div class="opcion"><input type="radio" name="estrellas" id="s2"><label for="s2">★★</label></div>
+                                <div class="opcion"><input type="radio" name="estrellas" id="s1"><label for="s1">★</label></div>
+                            </div>
+                        </div>
+                        <div class="campo-completo">
+                            <label for="r-texto">Tu experiencia</label>
+                            <textarea id="r-texto" required></textarea>
+                        </div>
+                    </div>
+                    <br>
+                    <button type="submit" class="boton boton-principal">Publicar reseña</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===== NEWSLETTER ===== -->
+    <section class="newsletter">
+        <div class="contenedor">
+            <div>
+                <h3>El Club Launane</h3>
+                <p>Novedades de temporada, ediciones limitadas y un 10 % en tu primer pedido.</p>
+            </div>
+            <form action="#">
+                <input type="email" placeholder="Tu correo electrónico" required aria-label="Correo electrónico">
+                <button type="submit" class="boton boton-principal">Unirme</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- ===== PIE DE PÁGINA ===== -->
+    <footer class="pie">
+        <div class="contenedor pie-columnas">
+            <div>
+                <a href="index.html" class="logo">Launane<span>Repostería de autor</span></a>
+                <p>Tartas y dulces artesanales diseñados a medida para tus momentos más especiales.</p>
+                <div class="redes">
+                    <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
+                    <a href="https://www.tiktok.com/" target="_blank" rel="noopener">TikTok</a>
+                    <a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a>
+                    <a href="https://www.pinterest.com/" target="_blank" rel="noopener">Pinterest</a>
+                </div>
+            </div>
+
+            <div>
+                <h4>Explora</h4>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="index.html#coleccion">Colección</a></li>
+                    <li><a href="pedidos.html">Hacer un pedido</a></li>
+                    <li><a href="resenas.html">Reseñas</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4>Ayuda</h4>
+                <ul>
+                    <li><a href="#">Preguntas frecuentes</a></li>
+                    <li><a href="#">Envíos y recogida</a></li>
+                    <li><a href="#">Alérgenos</a></li>
+                    <li><a href="#">Cuidado de tu tarta</a></li>
+                    <li><a href="#">Tarjetas regalo</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4>Visítanos</h4>
+                <ul>
+                    <li>Calle de las Rosas, 12</li>
+                    <li>28004 Madrid</li>
+                    <li><a href="tel:+34910000000">+34 910 000 000</a></li>
+                    <li><a href="mailto:hola@launane.es">hola@launane.es</a></li>
+                    <li>Mar–Sáb · 10:00–20:00</li>
+                </ul>
+                <div class="sellos-pie">
+                    <span>Artesanal</span>
+                    <span>Sin conservantes</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="pie-final">
+            <div class="contenedor">
+                <p>© 2026 Launane · Repostería de autor · Proyecto ficticio con fines formativos.</p>
+                <nav>
+                    <a href="#">Aviso legal</a>
+                    <a href="#">Privacidad</a>
+                    <a href="#">Cookies</a>
+                </nav>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
