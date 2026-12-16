@@ -6,7 +6,7 @@ Web de **Launane**, un obrador ficticio de tartas y repostería artesanal. Está
 
 ## 🔗 Demo
 
-👉 [Ver la web en vivo](https://TU-USUARIO.github.io/launane/)
+👉 [Ver la web en vivo](https://bagomezz2-oss.github.io/launane/)
 
 ## 📄 Páginas
 
