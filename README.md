@@ -56,6 +56,6 @@ No hace falta instalar nada: descarga el repositorio y abre `index.html` en el n
 
 ## 👤 Autor
 
-**Tu Nombre** · [LinkedIn](www.linkedin.com/in/brayan-gomez-zapata-142099133) · [GitHub](https://github.com/bagomezz2-oss)
+**Tu Nombre** · [LinkedIn](www.linkedin.com/in/brayan-gomez-zapata) · [GitHub](https://github.com/bagomezz2-oss)
 
 > Proyecto formativo. Launane es un negocio ficticio: los productos, precios, datos de contacto y reseñas son de ejemplo.
