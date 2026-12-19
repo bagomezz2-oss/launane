@@ -1,6 +1,6 @@
 # 🎂 Launane · Repostería de autor
 
-Web de **Launane**, un obrador ficticio de tartas y repostería artesanal. Está hecha con HTML, CSS y JavaScript puro, sin frameworks ni librerías. Tiene un diseño elegante y animaciones cuidadas que respetan la configuración de movimiento reducido del sistema.
+Web de **Launane**, un obrador de tartas y repostería artesanal. Está hecha con HTML, CSS y JavaScript puro, sin frameworks ni librerías. Tiene un diseño elegante y animaciones cuidadas que respetan la configuración de movimiento reducido del sistema.
 
 ![Vista de la web en escritorio y en móvil](docs/captura.webp)
 
